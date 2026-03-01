@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>User Authentication</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
+    </head>
+<body>
+    <!-- Register -->
+
+<div class="box" id="registerBox">
+
+<h2>Register</h2>
+
+<input type="text" id="regUser" placeholder="Username">
+
+<input type="password" id="regPass" placeholder="Password">
+
+<button onclick="register()">Register</button>
+
+<p onclick="showLogin()" style="color:blue;cursor:pointer;">
+Already have account? Login
+</p>
+
+</div>
+
+<!-- Login -->
+
+<div class="box hidden" id="loginBox">
+
+<h2>Login</h2>
+
+<input type="text" id="loginUser" placeholder="Username">
+
+<input type="password" id="loginPass" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<p onclick="showRegister()" style="color:blue;cursor:pointer;">
+Create Account
+</p>
+</div>
+
+<!-- Dashboard -->
+
+<div class="box hidden" id="dashboard">
+
+<h2>Welcome 🎉</h2>
+
+<p>You logged in successfully</p>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+
+</body>
+</html>
